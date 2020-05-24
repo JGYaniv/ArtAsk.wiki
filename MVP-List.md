@@ -71,5 +71,5 @@
 * For each art task they pick, they need to provide at least one link to an image of their work
 * Artists have a profile page that they can customize
 * Artists have an account page that includes a tab for connecting an online banking or paypal account
->*ET: 4 days*
+>*ET: 2 days*
 ***
