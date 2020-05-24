@@ -56,12 +56,12 @@
 * Add live chat feature to tasks page for client & artist to communicate
 * Implement using web sockets
 * Add chat bots with scripted behavior
-* Save chat to database when component unmounts (add messages table to db)
+* Save chat messages to database (add messages table to db)
 >*ET: 2 days*
 ***
 ## BONUS: Email Notifications
 * Send transactional emails using Sendgrid webhooks
 * Add notifications section to account page
-* Add email account verification and "verified_email" column to users table with a default value of false
+* Add email account verification (add email_verified col to users table)
 >*ET: 2 days*
 ***
