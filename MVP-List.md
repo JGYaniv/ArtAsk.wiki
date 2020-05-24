@@ -33,22 +33,34 @@
 * Account page allows client to edit account
 >*Due: 6/13/2020*
 ***
+## step 07: Artist Profile Page
+* Each artist has a profile page
+* A portfolio tab shows work samples for each type of task they can perform
+* An about page gives a background on the artist
+>*Due: 6/14/2020*
+***
 ## step 07: Production README
 * Describe stack
 * List features
->*Due: 6/14/2020*
+>*Due: 6/15/2020*
 ***
 ## BONUS: Payment Gateway
 * Create sandbox PayPal business account
-* Client account page has add payment method tab
+* Create add payment option form and add to client account page
 * Payment method is verified using the PayPal API
 * When creating a new task, client is prompted to select or create a payment method
-* When task is created, client is charged for the sum (through PayPal Sandbox)
+* When task is created, client is charged for the sum (through PayPal Sandbox) and receives and confirmation
 >*ET: 2 days*
 ***
 ## BONUS: Live Chat
 * Add live chat feature to tasks page for client & artist to communicate
 * Implement using web sockets
 * Add chat bots with scripted behavior
+>*ET: 2 days*
+***
+## BONUS: Email Notifications
+* Send transactional emails using Sendgrid webhooks
+* Add notifications section to account page
+* Add email account verification and "verified_email" column to users table with a default value of false
 >*ET: 2 days*
 ***
