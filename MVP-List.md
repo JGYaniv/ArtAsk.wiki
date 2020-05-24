@@ -73,3 +73,13 @@
 * Artists have an account page that includes a tab for connecting an online banking or paypal account
 >*ET: 2 days*
 ***
+
+> ### TaskRabbit
+> * Choose a task
+> * Provide task details
+> * Select price & confirm
+> * Get assigned a tasker
+> * Bonus: Become a Tasker
+> * Bonus: Fake Payment & Billing
+>
+>https://open.appacademy.io/learn/swe-in-person/full-stack-project/mvp-checklist
