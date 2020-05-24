@@ -56,6 +56,7 @@
 * Add live chat feature to tasks page for client & artist to communicate
 * Implement using web sockets
 * Add chat bots with scripted behavior
+* Save chat to database when component unmounts (add messages table to db)
 >*ET: 2 days*
 ***
 ## BONUS: Email Notifications
