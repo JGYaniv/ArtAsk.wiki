@@ -47,8 +47,8 @@
 ## BONUS: Payment Gateway
 * Create sandbox PayPal business account
 * Create add payment option form and add to client account page
-* Payment method is verified using the PayPal API
-* When creating a new task, client is prompted to select or create a payment method
+* Payment method is verified using the PayPal API (and added to a payment_options table in the db)
+* When creating a new task, client is prompted to select or create a payment method or just enter a CC num
 * When task is created, client is charged for the sum (through PayPal Sandbox) and receives and confirmation
 >*ET: 2 days*
 ***
@@ -64,4 +64,12 @@
 * Add notifications section to account page
 * Add email account verification (add email_verified col to users table)
 >*ET: 2 days*
+***
+## BONUS: Artist Portal
+* Artists can join the site as volunteers
+* The new artist form requires that they pick the type of art tasks they would like to do
+* For each art task they pick, they need to provide at least one link to an image of their work
+* Artists have a profile page that they can customize
+* Artists have an account page that includes a tab for connecting an online banking or paypal account
+>*ET: 4 days*
 ***
