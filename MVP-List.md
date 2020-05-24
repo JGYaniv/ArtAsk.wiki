@@ -1,10 +1,54 @@
 ***
 ### step 01: Heroku
-Create heroku app and make initial push
-
+* Create Heroku app
+* Make initial push
 >*Due: 6/6/2020*
 ***
-### step 01: Heroku
-Create heroku app and make initial push
-
->*Due: 6/6/2020*
+## step 02: User Authentication
+* Clients can sign up and sign in
+* Creating a new task requires signing in as a client type user
+* Demo login option provided
+>*Due: 6/7/2020*
+***
+## step 03: Task Form
+* Clients can create new tasks
+* Clients can select an artist to commission
+* Artists options are provided based on the task type
+* Artist options can be sorted
+>*Due: 6/8/2020*
+***
+## step 04: Task Page
+* Upon creation of task, a task page is created showing the task information
+* Client can edit the task
+* Clients can mark a task as completed
+>*Due: 6/9/2020*
+***
+## step 05: Review Form
+* After client marks task as completed, a modal w/review form appears
+>*Due: 6/10/2020*
+***
+## step 06: My Tasks & Account Pages
+* When logged in, client nav menu includes links to My Tasks & Account pages
+* My Tasks page includes all tasks, divided by completion status, sorted by date created
+* Account page allows client to edit account
+>*Due: 6/13/2020*
+***
+## step 07: Production README
+* Describe stack
+* List features
+>*Due: 6/14/2020*
+***
+## BONUS: Payment Gateway
+* Create sandbox PayPal business account
+* Client account page has add payment method tab
+* Payment method is verified using the PayPal API
+* When creating a new task, client is prompted to select or create a payment method
+* When task is created, client is charged for the sum (through PayPal Sandbox)
+>*ET: 2 days*
+***
+## BONUS: Live Chat
+* Add live chat feature to tasks page for client & artist to communicate
+* Implement using web sockets
+* Add chat bots with scripted behavior
+>*ET: 2 days*
+***
