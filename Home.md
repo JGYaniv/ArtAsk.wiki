@@ -1,6 +1,7 @@
-Welcome to the art-task wiki!
+Welcome to the ArtAsk wiki!
 
-# Art Task
-### a task rabbit clone for connecting artists & nonprofits
+# ArtAsk
+### Connecting nonprofits with artist volunteers
 
 * [mvp list](/jgyaniv/artask/wiki/mvp-list)
+* [schema](/jgyaniv/artask/wiki/schema)
