@@ -5,3 +5,4 @@ Welcome to the ArtAsk wiki!
 
 * [mvp list](/jgyaniv/artask/wiki/mvp-list)
 * [schema](/jgyaniv/artask/wiki/schema)
+* [sample state](/jgyaniv/ArtAsk/wiki/Sample-State)
