@@ -7,6 +7,7 @@
 | first_name | string | not null |
 | last_name | string | not null |
 | about | text | |
+| portfolio_url | string | not null |
 | profile_picture_url | string | not null |
 | phone_number | string | not null, unique |
 | password_digest | string | not null |
@@ -18,16 +19,33 @@
 * index on `phone_number, unique: true`
 * index on `session_token, unique: true`
 
+## task types
+| column name | data type | details |
+| --- |:---:| --- |
+| id | integer | not null, primary key |
+| name | string | not null |
+| description | text | not null |
+
+## artist task types
+| column name | data type | details |
+| --- |:---:| --- |
+| id | integer | not null, primary key |
+| artist_id | integer | not null |
+| task_type_id | integer | not null |
+
+* index on `artist_id`
+* index on `task_type_id`
+
 ## tasks
 | column name | data type | details |
 | --- |:---:| --- |
 | id | integer | not null, primary key |
-| artist_id | integer | not null, foreign key |
-| client_id | integer | not null, foreign key |
 | title | string | not null |
-| type | string | not null |
 | details | text | not null |
 | completed | boolean | not null |
+| artist_id | integer | not null, foreign key |
+| client_id | integer | not null, foreign key |
+| task_type_id | integer | not null |
 | start_date | datetime | not null |
 | end_date | datetime | not null |
 | created_at | datetime | not null |
