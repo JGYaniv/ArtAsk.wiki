@@ -4,7 +4,7 @@
         },  
         ui: {  
             progress_bar_step: 2,
-            display_review_modal: fals
+            display_review_modal: false
         },  
         entities: {  
             task_type: {  
