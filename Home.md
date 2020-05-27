@@ -1,7 +1,8 @@
 Welcome to the ArtAsk wiki!
 
-# [ArtAsk](https://artasks.herokuapp.com/)
+# ArtAsk
 ### Connecting nonprofits with artist volunteers
+# [ArtAsk Live](https://artasks.herokuapp.com/)
 
 * [mvp list](/jgyaniv/artask/wiki/mvp-list)
 * [schema](/jgyaniv/artask/wiki/schema)
