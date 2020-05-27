@@ -3,7 +3,8 @@
             currentUserId: 50  
         },  
         ui: {  
-            progress_bar_step: 2  
+            progress_bar_step: 2,
+            display_review_modal: fals
         },  
         entities: {  
             task_type: {  
