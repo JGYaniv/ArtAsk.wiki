@@ -36,9 +36,9 @@
 * Artist options can be sorted
 >*Due: 6/13/2020*
 ***
-## User Review
+## Task Review Form
 * After client marks task as completed, a modal w/review form appears
-* The artist is also prompted to submit a client review
+* Review form prompts client to rate how artist performed on the particular task
 >*Due: 6/14/2020*
 ***
 ## Production README
