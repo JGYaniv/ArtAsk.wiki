@@ -7,8 +7,7 @@
 | first_name | string | not null |
 | last_name | string | not null |
 | about | text | |
-| portfolio_url | string | not null |
-| profile_picture_url | string | not null |
+| portfolio_url | string | |
 | phone_number | string | not null, unique |
 | password_digest | string | not null |
 | session_token | string | not null, unique |
