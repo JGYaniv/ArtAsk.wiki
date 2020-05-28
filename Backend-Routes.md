@@ -27,3 +27,7 @@
 * `get /api/reviews/:reviewId` returns review data
 * `post /api/reviews` create new review
 * `update /api/reviews/:reviewId` update a review
+
+Notes:
+* Reviews are exclusively for completed tasks by design
+* Task types are not polymorphic, because the table would potentially need to hold a large amount of user ids. Instead there is a separate joins table artist_task_type, in which there will be a new record to join an artist with each of their task type associations.
