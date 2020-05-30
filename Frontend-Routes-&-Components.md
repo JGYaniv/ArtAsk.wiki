@@ -3,6 +3,8 @@
 * `Root`
   * `App`
     * `HeaderNotifications`
+      * `Route /` && `Route /dashboard` - anon func component written inline, instead of imported
+      * `Route /tasks` - same as above
     * `Route /` when not logged in
       * `NavMenu`
       * `Splash`
