@@ -2,6 +2,7 @@
 
 * `Root`
   * `App`
+    * `HeaderNotifications`
     * `Route /` when not logged in
       * `NavMenu`
       * `Splash`
