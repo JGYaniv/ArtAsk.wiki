@@ -7,6 +7,7 @@
       * `Route /tasks` - same as above
     * `Route /` when not logged in
       * `NavMenu`
+        * `TaskTypesDropDown`
       * `Splash`
         * `SplashBanner`
         * `PopularProjects`
@@ -29,6 +30,13 @@
       * `Route /dashboard/active`
         * `ActiveTaskList`
       * `FooterMenu`
+    * `Route /login`
+      * `LoginPage`
+        * `SignInOrUp` - prompts user if they want to log in or sign up
+        * `Route /login-form
+          * `LoginForm`
+        * `Route /signup-form`
+          * `SignupForm`
     * `Route /login`
       * `LoginForm`
     * `Route /signup`
