@@ -19,6 +19,7 @@
 * Each artist has a profile page
 * A portfolio tab shows work samples for each type of task they can perform
 * An about page gives a background on the artist
+* Setup s3 for aws
 >*Due: 6/9/2020*
 ***
 ## Tasks
