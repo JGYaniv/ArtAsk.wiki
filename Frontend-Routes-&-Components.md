@@ -31,16 +31,14 @@
         * `ActiveTaskList`
       * `FooterMenu`
     * `Route /login`
-      * `LoginPage`
-        * `SignInOrUp` - prompts user if they want to log in or sign up
-        * `Route /login-form
-          * `LoginForm`
-        * `Route /signup-form`
-          * `SignupForm`
-    * `Route /login`
-      * `LoginForm`
-    * `Route /signup`
-      * `ClientSignupForm` - different from login form, since requires many additional inputs
+      * `Route /a/`
+        * `SignInOrUp` - prompts user if they want to log in or sign up, also holds other auth forms
+        * `Route /a/login`
+          * `LogIn`
+        * `Route /a/signup`
+          * `SignUp`
+        * `Route /a/volunteer`
+          * `Volunteer`
     * `Route /tasks/new`
       * `NewTaskForm` - four step form
         * `Route /tasks/new/describe`
