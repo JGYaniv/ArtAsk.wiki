@@ -6,7 +6,7 @@ Component Structure:
     * (main component goes here)
 
 Component Routes:
-* `Route /` - when not logged in
+* `Route /` && `Route /splash` - when not logged in
   * `NavMenu`
     * `TaskTypesDropDown`
   * `Splash`
