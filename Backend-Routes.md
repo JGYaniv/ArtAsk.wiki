@@ -16,7 +16,7 @@
 * `get /api/users/:userId/tasks` returns data for tasks created by user
 * `get /api/tasks/:taskId` returns task data
 * `post /api/tasks` create new task
-* `update /api/tasks` updates a task
+* `patch /api/tasks` updates a task
 
 ## `task_types`
 * `get /api/task_types` returns data for all task types
@@ -26,7 +26,7 @@
 * `get /api/tasks/:taskId/reviews` returns data for reviews of performed tasks
 * `get /api/reviews/:reviewId` returns review data
 * `post /api/reviews` create new review
-* `update /api/reviews/:reviewId` update a review
+* `patch /api/reviews/:reviewId` update a review
 
 Notes:
 * Reviews are exclusively for completed tasks by design
