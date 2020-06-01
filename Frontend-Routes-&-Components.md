@@ -6,7 +6,7 @@ Component Structure:
     * (main component goes here)
 
 Component Routes:
-* `Route /` && `Route /splash` - when not logged in
+* `AuthRoute /splash`
   * `NavMenu`
     * `TaskTypesDropDown`
   * `Splash`
@@ -21,25 +21,24 @@ Component Routes:
     * `SignUpCallToAction`
     * `TaskTypesGrid`
   * `FooterMenu`
-* `Route /` && `Route /dashboard` - when logged in
-    * `NavMenu`
-    * `Route /dashboard/explore`
-      * `TaskTypesSearch`
-        * `TaskTypesGrid`
-      * `TodoList` - bonus feature that analyzes text and recommends TaskType based on content
-      * `RecommendedArtists` 
-    * `Route /dashboard/active`
-      * `ActiveTaskList`
-    * `FooterMenu`
-* `Route /login`
-    * `Route /a/`
-      * `SignInOrUp` - prompts user if they want to log in or sign up, also holds other auth forms
-      * `Route /a/login`
-        * `LogIn`
-      * `Route /a/signup`
-        * `SignUp`
-      * `Route /a/volunteer`
-        * `Volunteer`
+* `ProtectedRoute /dashboard`
+  * `NavMenu`
+  * `Route /dashboard/explore`
+    * `TaskTypesSearch`
+      * `TaskTypesGrid`
+    * `TodoList` - bonus feature that analyzes text and recommends TaskType based on content
+    * `RecommendedArtists` 
+  * `Route /dashboard/active`
+    * `ActiveTaskList`
+  * `FooterMenu`
+* `Route /a/`
+  * `Route exact /a/ SignInOrUp` - prompts user if they want to log in or sign up
+  * `Route /a/login`
+    * `LogIn`
+  * `Route /a/signup`
+    * `SignUp`
+  * `Route /a/volunteer`
+    * `Volunteer`
 * `Route /tasks/new`
   * `NewTaskForm` - four step form
   * `Route /tasks/new/describe`
@@ -50,10 +49,10 @@ Component Routes:
     * `SelectTime`
   * `Route /tasks/new/confirm`
     * `ConfirmForm`
-  * `Route /tasks/:taskId`
-    * `TaskShow`
-  * `Route /tasks/:taskId/edit`
-    * `TaskEdit`
+* `Route /tasks/:taskId`
+  * `TaskShow`
+* `Route /tasks/:taskId/edit`
+  * `TaskEdit`
 * `Route /account`
   * `AccountPanel`
   * `Route /account/profile`
