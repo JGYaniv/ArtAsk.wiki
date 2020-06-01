@@ -38,6 +38,14 @@
                             message: "Al's Despacito parody was a hit with our constituency."  
                         }  
                 }  
-            },  
-        }  
+            }  
+        },  
+        form: {
+          task_type_id: 2,
+          description: "Write a song for our new CTA video!",
+          account_type: "artist,
+          artist_id: null, (will be filled once an artist is selected),
+          start_date: 01/01/2021,
+          end_date: 03/01/2021
+        }
     }  
