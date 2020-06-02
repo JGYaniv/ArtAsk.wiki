@@ -1,6 +1,11 @@
     {  
         session: {  
-            currentUserId: 50  
+            currentUser: {
+                id: 5,
+                email: "bob@tablo.co",
+                first_name: "bobby",
+                last_name: "tables",
+             }  
         },  
         ui: {  
             progress_bar_step: 2,
