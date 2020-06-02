@@ -54,6 +54,7 @@ Component Routes:
 * `Route /tasks/:taskId/edit`
   * `TaskEdit`
 * `Route /account`
+  * `NavMenu`
   * `AccountPanel`
   * `Route /account/profile`
     * `AccountDetails`
