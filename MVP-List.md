@@ -2,25 +2,25 @@
 ## Heroku
 * Create Heroku app
 * Make initial push
->*Due: 6/6/2020*
+>*Due: 6/1/2020*
 ***
 ## Client User Authentication
 * Users can sign up and sign in as client
 * Creating a new task or viewing current tasks requires signing in as a client type user
 * Demo login option provided
->*Due: 6/7/2020*
+>*Due: 6/2/2020*
 ***
 ## Client Profile
 * When logged in, client nav menu includes links to My Account profile page
 * Profile page allows client to edit contact info, password, profile picture, and view transaction history.
->*Due: 6/8/2020*
+>*Due: 6/3/2020*
 ***
 ## Artist Profile
 * Each artist has a profile page
 * A portfolio tab shows work samples for each type of task they can perform
 * An about page gives a background on the artist
 * Setup s3 for aws
->*Due: 6/9/2020*
+>*Due: 6/4/2020*
 ***
 ## Tasks
 * Upon creation of task, a task page is created showing the task information
@@ -28,24 +28,24 @@
 * Clients can mark a task as completed
 * When logged in, client nav menu includes links to My Tasks
 * My Tasks page includes all tasks, divided by completion status, sorted by date created
->*Due: 6/10/2020*
+>*Due: 6/5/2020*
 ***
 ## Task Form
 * Clients can create new tasks
 * Clients can select an artist to commission
 * Artists options are provided based on the task type
 * Artist options can be sorted
->*Due: 6/13/2020*
+>*Due: 6/8/2020*
 ***
 ## Task Review Form
 * After client marks task as completed, a modal w/review form appears
 * Review form prompts client to rate how artist performed on the particular task
->*Due: 6/14/2020*
+>*Due: 6/9/2020*
 ***
 ## Production README
 * Describe stack
 * List features
->*Due: 6/15/2020*
+>*Due: 6/10/2020*
 ***
 ## BONUS: Payment Gateway
 * Create sandbox PayPal business account
