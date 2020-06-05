@@ -1,15 +1,26 @@
     {  
         session: {  
-            currentUser: {
-                id: 5,
-                email: "bob@tablo.co",
-                first_name: "bobby",
-                last_name: "tables",
-             }  
+            currentUserId: 5
         },  
         ui: {  
-            progress_bar_step: 2,
-            display_review_modal: false
+            modal: "",
+            task_form: {
+                task_type_id: 5,
+                step: 2,
+                describe: {
+                    interest: "browsing",
+                    location: "",
+                    size: "medium",
+                    details: "We need a musician to perform at our annual block party fundraiser!"
+                },
+                select_artist: {
+                    artist_id: 10
+                },
+                select_time: {
+                     start_date: "",
+                     end_date: ""
+                }
+            }
         },  
         entities: {  
             task_type: {  
@@ -44,6 +55,14 @@
                 },
             },
             users: {  
+                5: {  
+                    id: 5,  
+                    first_name: "bobby",  
+                    last_name: "tables",
+                    email: "bob@tablo.co",  
+                    profile_picture_url: "",  
+                    reviews: []
+                },  
                 10: {  
                     id: 10,  
                     first_name: "Rick",  
@@ -59,13 +78,11 @@
                     reviews: [30] 
                 }  
             }  
-        },  
-        form: {
-          task_type_id: 2,
-          title: "New Jingle",
-          details: "Write a song for our new CTA video!",
-          artist_id: 5,
-          start_date: 01/01/2021,
-          end_date: 03/01/2021
+        },
+        errors: {
+            session: [],
+            user: [],
+            tasks: [],
+            task_form: [],
         }
     }  
