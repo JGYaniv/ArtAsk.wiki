@@ -23,9 +23,10 @@
 * `get /api/task_types` returns data for all task types
 * `get /api/task_types/:taskTypeId` returns task type data
 * `get /api/task_types/:taskTypeId/artists` returns artists who can perform this type of task
-* `get /api/task_types/:taskTypeId/artists` returns a recent review of each artist who can perform this type of task
+* `get /api/task_types/:taskTypeId/reviews` returns reviews for artists who can perform this type of task
 
 ## `reviews`
+* `get /api/users/:userId/reviews` returns all reviews for a user
 * `get /api/reviews/:reviewId` returns review data
 * `post /api/reviews` create new review
 * `patch /api/reviews/:reviewId` update a review
